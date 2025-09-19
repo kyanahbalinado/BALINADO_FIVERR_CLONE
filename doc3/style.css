@@ -1,0 +1,111 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+.navbar .nav-link {
+  color: #566257 !important;
+  transition: 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #ffc107 !important;
+}
+.dropdown-menu {
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Containers */
+.container {
+  margin-top: 20px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #28a745;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #218838;
+}
+.btn-success {
+  background-color: #17a2b8;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #138496;
+}
+.btn-warning {
+  background-color: #ffc107;
+  border: none;
+}
+.btn-warning:hover {
+  background-color: #e0a800;
+}
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.card-body {
+  padding: 20px;
+}
+.card h5 {
+  font-weight: bold;
+  color: #343a40;
+}
+
+/* Forms */
+form input[type="text"],
+form input[type="password"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+form textarea {
+  resize: vertical;
+}
+
+/* Alerts */
+.alert {
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 15px;
+}
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Headings */
+h2, h3 {
+  font-weight: 600;
+  color: #343a40;
+}
